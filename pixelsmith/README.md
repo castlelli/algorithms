@@ -1,5 +1,7 @@
 # Pixelsmith
 
+[![The Pixelsmith website: “Forge your pixels.” beside a photo of two parrots being recompressed block by block, with live quality, size, ratio and PSNR readouts.](assets/hero.webp)](https://castlelli.github.io/algorithms/pixelsmith/)
+
 Free, open-source image tools written in C: a DCT image codec built from the 8×8 block up, plus
 resizing, cropping, rotation, tone and color adjustments, filters, palette reduction with
 dithering, and quality metrics. One small C11 library, one command-line tool, and the same code
